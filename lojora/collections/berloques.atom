@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
-  <id>https://www.karinapratas.com.br/collections/all.atom</id>
-  <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/collections/all"/>
-  <link rel="self" type="application/atom+xml" href="https://www.karinapratas.com.br/collections/berloques.atom"/>
+  <id>collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="collections/all"/>
+  <link rel="self" type="application/atom+xml" href="collections/berloques.atom"/>
   <title>Karina Pratas </title>
   <updated>2026-08-18T15:47:57-03:00</updated>
   <author>
     <name>Karina Pratas </name>
   </author>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10768008675609</id>
+    <id>products/10768008675609</id>
     <published>2026-08-18T15:47:57-03:00</published>
     <updated>2026-08-18T15:47:57-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-nossa-senhora-aparecida-azul-em-prata-925-01"/>
+    <link rel="alternate" type="text/html" href="products/berloque-nossa-senhora-aparecida-azul-em-prata-925-01"/>
     <title>Berloque Nossa Senhora Aparecida Azul em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas</s:vendor>
@@ -57,7 +57,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10768008675609</id>
+      <id>products/10768008675609</id>
       <title>Default Title</title>
       <s:price currency="BRL">119.90</s:price>
       <s:sku>BL-168</s:sku>
@@ -65,10 +65,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757418418457</id>
+    <id>products/10757418418457</id>
     <published>2026-08-12T16:34:10-03:00</published>
     <updated>2026-08-12T16:34:10-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bandeira-do-japao-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bandeira-do-japao-em-prata-925"/>
     <title>Berloque Bandeira do Japão em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -110,7 +110,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757418418457</id>
+      <id>products/10757418418457</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku/>
@@ -118,10 +118,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757375918361</id>
+    <id>products/10757375918361</id>
     <published>2026-08-12T16:08:33-03:00</published>
     <updated>2026-08-12T16:08:33-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bandeira-do-chile-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bandeira-do-chile-em-prata-925"/>
     <title>Berloque Bandeira do Chile em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -164,7 +164,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757375918361</id>
+      <id>products/10757375918361</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku/>
@@ -172,10 +172,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757366776089</id>
+    <id>products/10757366776089</id>
     <published>2026-08-12T16:01:43-03:00</published>
     <updated>2026-08-12T16:01:43-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bandeira-da-grecia-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bandeira-da-grecia-em-prata-925"/>
     <title>Berloque Bandeira da Grécia em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -217,7 +217,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757366776089</id>
+      <id>products/10757366776089</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku/>
@@ -225,10 +225,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757351473433</id>
+    <id>products/10757351473433</id>
     <published>2026-08-12T15:50:33-03:00</published>
     <updated>2026-08-12T15:50:33-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bandeira-de-portugal-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bandeira-de-portugal-em-prata-925"/>
     <title>Berloque Bandeira de Portugal em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -286,7 +286,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757351473433</id>
+      <id>products/10757351473433</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku/>
@@ -294,10 +294,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757328142617</id>
+    <id>products/10757328142617</id>
     <published>2026-08-12T15:17:17-03:00</published>
     <updated>2026-08-12T15:17:17-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bandeira-da-inglaterra-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bandeira-da-inglaterra-em-prata-925"/>
     <title>Berloque Bandeira da Inglaterra em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -333,7 +333,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757328142617</id>
+      <id>products/10757328142617</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku/>
@@ -341,10 +341,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757311168793</id>
+    <id>products/10757311168793</id>
     <published>2026-08-12T14:35:54-03:00</published>
     <updated>2026-08-12T14:35:54-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-corrida-21k-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-corrida-21k-em-prata-925"/>
     <title>Berloque Corrida 21K em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -386,7 +386,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757311168793</id>
+      <id>products/10757311168793</id>
       <title>Default Title</title>
       <s:price currency="BRL">109.90</s:price>
       <s:sku/>
@@ -394,10 +394,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757230723353</id>
+    <id>products/10757230723353</id>
     <published>2026-08-12T12:21:12-03:00</published>
     <updated>2026-08-12T12:21:12-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-corrida-10k-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-corrida-10k-em-prata-925"/>
     <title>Berloque Corrida 10K em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -454,7 +454,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757230723353</id>
+      <id>products/10757230723353</id>
       <title>Default Title</title>
       <s:price currency="BRL">109.90</s:price>
       <s:sku/>
@@ -462,10 +462,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10757220729113</id>
+    <id>products/10757220729113</id>
     <published>2026-08-12T11:58:18-03:00</published>
     <updated>2026-08-12T11:58:18-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-corrida-5k"/>
+    <link rel="alternate" type="text/html" href="products/berloque-corrida-5k"/>
     <title>Berloque Corrida 5K</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -508,7 +508,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10757220729113</id>
+      <id>products/10757220729113</id>
       <title>Default Title</title>
       <s:price currency="BRL">109.90</s:price>
       <s:sku/>
@@ -516,10 +516,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10756148592921</id>
+    <id>products/10756148592921</id>
     <published>2026-08-11T17:13:22-03:00</published>
     <updated>2026-08-11T17:13:22-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-enfermagem-em-prata-926"/>
+    <link rel="alternate" type="text/html" href="products/berloque-enfermagem-em-prata-926"/>
     <title>Berloque Enfermagem em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -561,7 +561,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10756148592921</id>
+      <id>products/10756148592921</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku>BL-169</s:sku>
@@ -569,10 +569,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10756143317273</id>
+    <id>products/10756143317273</id>
     <published>2026-08-11T17:07:59-03:00</published>
     <updated>2026-08-11T17:07:59-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-odontologia-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-odontologia-em-prata-925"/>
     <title>Berloque Odontologia em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -614,7 +614,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10756143317273</id>
+      <id>products/10756143317273</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku>BL-170</s:sku>
@@ -622,10 +622,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10756127392025</id>
+    <id>products/10756127392025</id>
     <published>2026-08-11T16:25:37-03:00</published>
     <updated>2026-08-11T16:25:37-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-agro-da-sorte-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-agro-da-sorte-em-prata-925"/>
     <title>Berloque Agro da Sorte em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -670,7 +670,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10756127392025</id>
+      <id>products/10756127392025</id>
       <title>Default Title</title>
       <s:price currency="BRL">138.89</s:price>
       <s:sku/>
@@ -678,10 +678,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10742164783385</id>
+    <id>products/10742164783385</id>
     <published>2026-07-30T12:43:16-03:00</published>
     <updated>2026-07-30T12:43:16-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-globo-giratorio-em-prata"/>
+    <link rel="alternate" type="text/html" href="products/berloque-globo-giratorio-em-prata"/>
     <title>Berloque Globo Giratório em Prata</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -716,7 +716,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10742164783385</id>
+      <id>products/10742164783385</id>
       <title>Default Title</title>
       <s:price currency="BRL">138.80</s:price>
       <s:sku/>
@@ -724,10 +724,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10739011158297</id>
+    <id>products/10739011158297</id>
     <published>2026-07-28T12:00:49-03:00</published>
     <updated>2026-07-28T12:00:49-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-nutricao-em-prata"/>
+    <link rel="alternate" type="text/html" href="products/berloque-nutricao-em-prata"/>
     <title>Berloque Nutrição em Prata</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -762,7 +762,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10739011158297</id>
+      <id>products/10739011158297</id>
       <title>Default Title</title>
       <s:price currency="BRL">138.80</s:price>
       <s:sku>BL-166</s:sku>
@@ -770,10 +770,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10738969968921</id>
+    <id>products/10738969968921</id>
     <published>2026-07-28T10:47:43-03:00</published>
     <updated>2026-07-28T10:47:43-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-enfermagem-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-enfermagem-em-prata-925"/>
     <title>Berloque Enfermagem em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -807,7 +807,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10738969968921</id>
+      <id>products/10738969968921</id>
       <title>Default Title</title>
       <s:price currency="BRL">138.80</s:price>
       <s:sku>BL-165</s:sku>
@@ -815,10 +815,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10302039851289</id>
+    <id>products/10302039851289</id>
     <published>2026-07-27T11:06:05-03:00</published>
     <updated>2026-07-27T11:06:05-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-sete-chakras-com-pedra-zirconia-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-sete-chakras-com-pedra-zirconia-prata-925"/>
     <title>Berloque Sete Chakras Com Pedra Zircônia Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -888,7 +888,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10302039851289</id>
+      <id>products/10302039851289</id>
       <title>Default Title</title>
       <s:price currency="BRL">118.80</s:price>
       <s:sku>BL-074</s:sku>
@@ -896,10 +896,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10605513310489</id>
+    <id>products/10605513310489</id>
     <published>2026-07-27T11:00:32-03:00</published>
     <updated>2026-07-27T11:00:32-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-bola-de-volei-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-bola-de-volei-prata-925"/>
     <title>Berloque Bola de Vôlei Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -946,7 +946,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10605513310489</id>
+      <id>products/10605513310489</id>
       <title>Default Title</title>
       <s:price currency="BRL">158.80</s:price>
       <s:sku>BL-086</s:sku>
@@ -954,10 +954,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9796477190425</id>
+    <id>products/9796477190425</id>
     <published>2026-07-24T13:39:44-03:00</published>
     <updated>2026-07-24T13:39:44-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-chapeu-country-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-chapeu-country-prata-925"/>
     <title>Berloque Chapéu Country de Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1001,7 +1001,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9796477190425</id>
+      <id>products/9796477190425</id>
       <title>Default Title</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>BL-160</s:sku>
@@ -1009,10 +1009,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10733013500185</id>
+    <id>products/10733013500185</id>
     <published>2026-07-21T13:09:49-03:00</published>
     <updated>2026-07-21T13:09:49-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pingente-mao-de-fatima-em-prata"/>
+    <link rel="alternate" type="text/html" href="products/pingente-mao-de-fatima-em-prata"/>
     <title>Pingente Mão de Fátima em Prata</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1075,7 +1075,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10733013500185</id>
+      <id>products/10733013500185</id>
       <title>Default Title</title>
       <s:price currency="BRL">119.90</s:price>
       <s:sku>BL-163</s:sku>
@@ -1083,10 +1083,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10691422322969</id>
+    <id>products/10691422322969</id>
     <published>2026-07-06T16:18:00-03:00</published>
     <updated>2026-07-06T16:18:00-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-chinelo-vermelho-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-chinelo-vermelho-em-prata-925"/>
     <title>Berloque Chinelo Vermelho em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1136,7 +1136,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10691422322969</id>
+      <id>products/10691422322969</id>
       <title>Default Title</title>
       <s:price currency="BRL">108.80</s:price>
       <s:sku>BL-128</s:sku>
@@ -1144,10 +1144,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10688394035481</id>
+    <id>products/10688394035481</id>
     <published>2026-07-03T14:31:40-03:00</published>
     <updated>2026-07-03T14:31:40-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-passador-sao-bento-em-prata"/>
+    <link rel="alternate" type="text/html" href="products/berloque-passador-sao-bento-em-prata"/>
     <title>Berloque Passador São Bento em Prata</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1205,7 +1205,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10688394035481</id>
+      <id>products/10688394035481</id>
       <title>Default Title</title>
       <s:price currency="BRL">138.80</s:price>
       <s:sku>BL-115</s:sku>
@@ -1213,10 +1213,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10688216793369</id>
+    <id>products/10688216793369</id>
     <published>2026-07-03T12:52:04-03:00</published>
     <updated>2026-07-03T12:52:04-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-nossa-senhora-aparecida-3d-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-nossa-senhora-aparecida-3d-em-prata-925"/>
     <title>Berloque Nossa Senhora Aparecida 3D em Prata</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas</s:vendor>
@@ -1255,7 +1255,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10688216793369</id>
+      <id>products/10688216793369</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku>BL-119</s:sku>
@@ -1263,10 +1263,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10676361953561</id>
+    <id>products/10676361953561</id>
     <published>2026-06-23T16:47:29-03:00</published>
     <updated>2026-06-23T16:47:29-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-coracao-brasil-verde-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-coracao-brasil-verde-em-prata-925"/>
     <title>Berloque Coração Brasil Verde em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1316,7 +1316,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10676361953561</id>
+      <id>products/10676361953561</id>
       <title>Default Title</title>
       <s:price currency="BRL">129.90</s:price>
       <s:sku>BL-120</s:sku>
@@ -1324,10 +1324,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10676166557977</id>
+    <id>products/10676166557977</id>
     <published>2026-06-23T08:51:03-03:00</published>
     <updated>2026-06-23T08:51:03-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-balao-coracao-colorido-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-balao-coracao-colorido-em-prata-925"/>
     <title>Berloque Balão Coração Colorido em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1377,7 +1377,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10676166557977</id>
+      <id>products/10676166557977</id>
       <title>Default Title</title>
       <s:price currency="BRL">79.90</s:price>
       <s:sku>BL-133</s:sku>
@@ -1385,10 +1385,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10676165378329</id>
+    <id>products/10676165378329</id>
     <published>2026-06-23T08:43:40-03:00</published>
     <updated>2026-06-23T08:43:40-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-anjo-da-guarda-com-zirconias-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="products/berloque-anjo-da-guarda-com-zirconias-em-prata-925"/>
     <title>Berloque Anjo da Guarda com Zircônias em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1438,7 +1438,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10676165378329</id>
+      <id>products/10676165378329</id>
       <title>Default Title</title>
       <s:price currency="BRL">109.90</s:price>
       <s:sku>BL-132</s:sku>
