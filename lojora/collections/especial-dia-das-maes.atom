@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
-  <id>https://www.karinapratas.com.br/collections/all.atom</id>
-  <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/collections/all"/>
-  <link rel="self" type="application/atom+xml" href="https://www.karinapratas.com.br/collections/especial-dia-das-maes.atom"/>
+  <id>https://www./collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www./collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www./collections/especial-dia-das-maes.atom"/>
   <title>Karina Pratas </title>
   <updated>2026-04-28T16:19:47-03:00</updated>
   <author>
     <name>Karina Pratas </name>
   </author>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10602957504793</id>
+    <id>https://www./products/10602957504793</id>
     <published>2026-04-28T16:19:47-03:00</published>
     <updated>2026-04-28T16:19:47-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-seja-forte-e-corajosa-prata-925-copia"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-seja-forte-e-corajosa-prata-925-copia"/>
     <title>Colar Medalha O amor dela foi o começo de tudo Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas</s:vendor>
@@ -76,7 +76,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10602957504793</id>
+      <id>https://www./products/10602957504793</id>
       <title>Default Title</title>
       <s:price currency="BRL">179.90</s:price>
       <s:sku>C-000200</s:sku>
@@ -84,10 +84,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10323883327769</id>
+    <id>https://www./products/10323883327769</id>
     <published>2026-04-11T14:47:46-03:00</published>
     <updated>2026-04-11T14:47:46-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/conjunto-colar-e-brinco-ponto-de-luz-coracao-vermelho-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/conjunto-colar-e-brinco-ponto-de-luz-coracao-vermelho-prata-925"/>
     <title>Conjunto Colar e Brinco Ponto de Luz Coração Vermelho Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas</s:vendor>
@@ -131,7 +131,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10323883327769</id>
+      <id>https://www./products/10323883327769</id>
       <title>Default Title</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-091</s:sku>
@@ -139,10 +139,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10315989680409</id>
+    <id>https://www./products/10315989680409</id>
     <published>2026-04-03T10:28:19-03:00</published>
     <updated>2026-04-03T10:28:19-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/kit-conjunto-colar-seja-forte-e-corajosa"/>
+    <link rel="alternate" type="text/html" href="https://www./products/kit-conjunto-colar-seja-forte-e-corajosa"/>
     <title>Kit Conjunto Colar e Brinco Seja Forte e Corajosa</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -189,7 +189,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10315989680409</id>
+      <id>https://www./products/10315989680409</id>
       <title>Default Title</title>
       <s:price currency="BRL">299.00</s:price>
       <s:sku>C-103</s:sku>
@@ -197,10 +197,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10253561200921</id>
+    <id>https://www./products/10253561200921</id>
     <published>2026-01-27T07:10:00-03:00</published>
     <updated>2026-01-27T07:10:00-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-infinito-cravejado-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-infinito-cravejado-em-prata-925"/>
     <title>Colar Infinito Cravejado em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -248,7 +248,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10253561200921</id>
+      <id>https://www./products/10253561200921</id>
       <title>Default Title</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku>C-112</s:sku>
@@ -256,10 +256,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10020117446937</id>
+    <id>https://www./products/10020117446937</id>
     <published>2025-09-02T09:24:09-03:00</published>
     <updated>2025-09-02T09:24:09-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-seja-forte-e-corajosa-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-seja-forte-e-corajosa-prata-925"/>
     <title>Colar Seja Forte e Corajosa Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -302,7 +302,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020117446937</id>
+      <id>https://www./products/10020117446937</id>
       <title>Default Title</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-102</s:sku>
@@ -310,10 +310,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9908593656089</id>
+    <id>https://www./products/9908593656089</id>
     <published>2025-04-10T13:12:25-03:00</published>
     <updated>2025-04-10T13:12:25-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-menino-45-cm-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-menino-45-cm-prata-925"/>
     <title>Colar Menino em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -344,7 +344,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9908593656089</id>
+      <id>https://www./products/9908593656089</id>
       <title>Default Title</title>
       <s:price currency="BRL">159.90</s:price>
       <s:sku>C-140</s:sku>
@@ -352,10 +352,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794884567321</id>
+    <id>https://www./products/9794884567321</id>
     <published>2024-12-19T14:35:59-03:00</published>
     <updated>2024-12-19T14:35:59-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-de-prata-nossa-senhora-aparecida-cravejado-azul"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-de-prata-nossa-senhora-aparecida-cravejado-azul"/>
     <title>Colar Nossa Senhora Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -402,7 +402,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794884567321</id>
+      <id>https://www./products/9794884567321</id>
       <title>Default Title</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-129</s:sku>

@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
-  <id>https://www.karinapratas.com.br/collections/all.atom</id>
-  <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/collections/all"/>
-  <link rel="self" type="application/atom+xml" href="https://www.karinapratas.com.br/collections/joias-para-presentear.atom"/>
+  <id>https://www./collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www./collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www./collections/joias-para-presentear.atom"/>
   <title>Karina Pratas </title>
   <updated>2026-05-12T15:10:17-03:00</updated>
   <author>
     <name>Karina Pratas </name>
   </author>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10620154085657</id>
+    <id>https://www./products/10620154085657</id>
     <published>2026-05-12T15:10:17-03:00</published>
     <updated>2026-05-12T15:10:17-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/kit-colares-love-lock-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/kit-colares-love-lock-prata-925"/>
     <title>Kit Colares Love Lock Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -62,7 +62,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10620154085657</id>
+      <id>https://www./products/10620154085657</id>
       <title>Default Title</title>
       <s:price currency="BRL">309.80</s:price>
       <s:sku/>
@@ -70,10 +70,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10608375234841</id>
+    <id>https://www./products/10608375234841</id>
     <published>2026-05-03T17:04:29-03:00</published>
     <updated>2026-05-03T17:04:29-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-chapeu-amp-cavalo-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/berloque-chapeu-amp-cavalo-prata-925"/>
     <title>Berloque Chapéu &amp; Cavalo Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -121,7 +121,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10608375234841</id>
+      <id>https://www./products/10608375234841</id>
       <title>Default Title</title>
       <s:price currency="BRL">128.80</s:price>
       <s:sku>BL-095</s:sku>
@@ -129,10 +129,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10315989680409</id>
+    <id>https://www./products/10315989680409</id>
     <published>2026-04-03T10:28:19-03:00</published>
     <updated>2026-04-03T10:28:19-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/kit-conjunto-colar-seja-forte-e-corajosa"/>
+    <link rel="alternate" type="text/html" href="https://www./products/kit-conjunto-colar-seja-forte-e-corajosa"/>
     <title>Kit Conjunto Colar e Brinco Seja Forte e Corajosa</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -179,7 +179,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10315989680409</id>
+      <id>https://www./products/10315989680409</id>
       <title>Default Title</title>
       <s:price currency="BRL">299.00</s:price>
       <s:sku>C-103</s:sku>
@@ -187,10 +187,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10304855277849</id>
+    <id>https://www./products/10304855277849</id>
     <published>2026-03-21T18:43:39-03:00</published>
     <updated>2026-03-21T18:43:39-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-menina-em-prata-925-copia"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-menina-em-prata-925-copia"/>
     <title>Colar Menino em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas</s:vendor>
@@ -257,7 +257,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10304855277849</id>
+      <id>https://www./products/10304855277849</id>
       <title>Default Title</title>
       <s:price currency="BRL">159.90</s:price>
       <s:sku>C-138</s:sku>
@@ -265,10 +265,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10304822575385</id>
+    <id>https://www./products/10304822575385</id>
     <published>2026-03-21T16:52:29-03:00</published>
     <updated>2026-03-21T16:52:29-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-chave-e-cadeado-45-cm-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-chave-e-cadeado-45-cm-em-prata-925"/>
     <title>Colar Chave e Cadeado 45 cm em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -318,7 +318,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10304822575385</id>
+      <id>https://www./products/10304822575385</id>
       <title>Default Title</title>
       <s:price currency="BRL">169.90</s:price>
       <s:sku>C-104</s:sku>
@@ -326,10 +326,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10301483122969</id>
+    <id>https://www./products/10301483122969</id>
     <published>2026-03-18T17:20:53-03:00</published>
     <updated>2026-03-18T17:20:53-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-cristo-redentor-prata-926"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-cristo-redentor-prata-926"/>
     <title>Colar Cristo Redentor Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -398,7 +398,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10301483122969</id>
+      <id>https://www./products/10301483122969</id>
       <title>Default Title</title>
       <s:price currency="BRL">129.90</s:price>
       <s:sku/>
@@ -406,10 +406,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10301480861977</id>
+    <id>https://www./products/10301480861977</id>
     <published>2026-03-18T17:12:39-03:00</published>
     <updated>2026-03-18T17:12:39-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-cristo-redentor-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-cristo-redentor-prata-925"/>
     <title>Colar Cristo Redentor Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -478,7 +478,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10301480861977</id>
+      <id>https://www./products/10301480861977</id>
       <title>Default Title</title>
       <s:price currency="BRL">139.90</s:price>
       <s:sku/>
@@ -486,10 +486,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10293824028953</id>
+    <id>https://www./products/10293824028953</id>
     <published>2026-03-11T19:45:08-03:00</published>
     <updated>2026-03-11T19:45:08-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-estetoscopio-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-estetoscopio-em-prata-925"/>
     <title>Colar Estetoscópio em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -504,7 +504,7 @@
         <strong>Tipo: </strong><br>
         <strong>Preço: </strong>
             199.90 - 398.80
-            <a href="https://www.karinapratas.com.br/products/colar-estetoscopio-em-prata-925">(2 variants)</a>
+            <a href="https://www./products/colar-estetoscopio-em-prata-925">(2 variants)</a>
       </p>
     </td>
   </tr>
@@ -572,14 +572,14 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10293824028953</id>
+      <id>https://www./products/10293824028953</id>
       <title>Prata</title>
       <s:price currency="BRL">199.90</s:price>
       <s:sku>C-135</s:sku>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10293824028953</id>
+      <id>https://www./products/10293824028953</id>
       <title>Dourado</title>
       <s:price currency="BRL">398.80</s:price>
       <s:sku>C-136</s:sku>
@@ -587,10 +587,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10264766218521</id>
+    <id>https://www./products/10264766218521</id>
     <published>2026-02-06T19:24:56-03:00</published>
     <updated>2026-02-06T19:24:56-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/kit-colar-sol-e-lua-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/kit-colar-sol-e-lua-prata-925"/>
     <title>Kit Colar Sol e Colar Lua Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -654,7 +654,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10264766218521</id>
+      <id>https://www./products/10264766218521</id>
       <title>Default Title</title>
       <s:price currency="BRL">269.90</s:price>
       <s:sku>C-120</s:sku>
@@ -662,10 +662,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10248404074777</id>
+    <id>https://www./products/10248404074777</id>
     <published>2026-01-23T11:56:42-03:00</published>
     <updated>2026-01-23T11:56:42-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-boiadeira-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/berloque-boiadeira-prata-925"/>
     <title>Berloque Boiadeira Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -712,7 +712,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10248404074777</id>
+      <id>https://www./products/10248404074777</id>
       <title>Default Title</title>
       <s:price currency="BRL">148.80</s:price>
       <s:sku>BL-027</s:sku>
@@ -720,10 +720,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10154723508505</id>
+    <id>https://www./products/10154723508505</id>
     <published>2025-10-04T14:07:30-03:00</published>
     <updated>2025-10-04T14:07:30-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-filhos-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-filhos-em-prata-925"/>
     <title>Colar Menina em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -759,7 +759,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10154723508505</id>
+      <id>https://www./products/10154723508505</id>
       <title>Default Title</title>
       <s:price currency="BRL">159.90</s:price>
       <s:sku>C-137</s:sku>
@@ -767,10 +767,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10009782452505</id>
+    <id>https://www./products/10009782452505</id>
     <published>2025-09-24T14:01:00-03:00</published>
     <updated>2025-09-24T14:01:00-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-agro-bota-estribo-e-cavalo-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/berloque-agro-bota-estribo-e-cavalo-prata-925"/>
     <title>Berloque Agro Bota, Estribo e Cavalo Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -836,7 +836,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10009782452505</id>
+      <id>https://www./products/10009782452505</id>
       <title>Default Title</title>
       <s:price currency="BRL">158.80</s:price>
       <s:sku>BL-029</s:sku>
@@ -844,10 +844,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10009806405913</id>
+    <id>https://www./products/10009806405913</id>
     <published>2025-09-24T14:00:43-03:00</published>
     <updated>2025-09-24T14:00:43-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/berloque-agro-trator-milho-e-vagem-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/berloque-agro-trator-milho-e-vagem-prata-925"/>
     <title>Berloque Agro Trator, Milho e Vagem Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -894,7 +894,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10009806405913</id>
+      <id>https://www./products/10009806405913</id>
       <title>Default Title</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>BL-030</s:sku>
@@ -902,10 +902,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10020260479257</id>
+    <id>https://www./products/10020260479257</id>
     <published>2025-09-02T10:22:38-03:00</published>
     <updated>2025-09-02T10:22:38-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/kit-colar-inicias-e-colar-coracao-cravejado-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/kit-colar-inicias-e-colar-coracao-cravejado-em-prata-925"/>
     <title>Kit Colar Inicias e Colar Coração Cravejado em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -953,182 +953,182 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>A</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>B</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>C</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>D</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>E</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>F</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>G</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>H</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>I</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>J</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>K</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>L</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>M</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>N</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>O</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>P</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>Q</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>R</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>S</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>T</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>U</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>V</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>W</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>X</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>Y</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10020260479257</id>
+      <id>https://www./products/10020260479257</id>
       <title>Z</title>
       <s:price currency="BRL">298.80</s:price>
       <s:sku/>
@@ -1136,10 +1136,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9948237791513</id>
+    <id>https://www./products/9948237791513</id>
     <published>2025-06-05T12:01:58-03:00</published>
     <updated>2025-06-05T12:01:58-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-coracao-vazado-com-zirconia-10mm-prata-925-45-cm"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-coracao-vazado-com-zirconia-10mm-prata-925-45-cm"/>
     <title>Colar Coração Vazado com Zircônia Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1185,7 +1185,7 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9948237791513</id>
+      <id>https://www./products/9948237791513</id>
       <title>Default Title</title>
       <s:price currency="BRL">169.90</s:price>
       <s:sku>C-109</s:sku>
@@ -1193,10 +1193,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9846302474521</id>
+    <id>https://www./products/9846302474521</id>
     <published>2025-02-12T23:49:34-03:00</published>
     <updated>2025-02-12T23:49:34-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/conjunto-colar-e-brinco-ponto-de-luz-coracao-cristal-de-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/conjunto-colar-e-brinco-ponto-de-luz-coracao-cristal-de-prata-925"/>
     <title>Conjunto Colar e Brinco Ponto de Luz Coração em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1255,35 +1255,35 @@ Caixa de joias exclusiva Karina Pratas
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9846302474521</id>
+      <id>https://www./products/9846302474521</id>
       <title>CRISTAL</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-0111</s:sku>
       <s:grams>60</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9846302474521</id>
+      <id>https://www./products/9846302474521</id>
       <title>VERDE ESMERALDA</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>00000</s:sku>
       <s:grams>60</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9846302474521</id>
+      <id>https://www./products/9846302474521</id>
       <title>VERMELHO</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-010</s:sku>
       <s:grams>60</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9846302474521</id>
+      <id>https://www./products/9846302474521</id>
       <title>PRETO</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-014</s:sku>
       <s:grams>60</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9846302474521</id>
+      <id>https://www./products/9846302474521</id>
       <title>AZUL</title>
       <s:price currency="BRL">189.90</s:price>
       <s:sku>C-094</s:sku>
@@ -1291,10 +1291,10 @@ Caixa de joias exclusiva Karina Pratas
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9795415965977</id>
+    <id>https://www./products/9795415965977</id>
     <published>2024-12-19T23:50:48-03:00</published>
     <updated>2024-12-19T23:50:48-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/colar-de-prata-letra-inicial-cravejada"/>
+    <link rel="alternate" type="text/html" href="https://www./products/colar-de-prata-letra-inicial-cravejada"/>
     <title>Colar Letra Inicial Cravejada em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1340,182 +1340,182 @@ Mais do que uma joia, este berloque representa a proteção e a fé que acompanh
     </summary>
     <s:tag>2letra</s:tag>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>A</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-001</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>B</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-B</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>C</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-003</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>D</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-D</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>E</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-E</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>F</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-F</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>G</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-G</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>H</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-H</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>I</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-I</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>J</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-010</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>K</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-011</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>L</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-012</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>M</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-M</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>N</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-N</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>O</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-O</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>P</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-016</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>Q</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-Q</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>R</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-R</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>S</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-S</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>T</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-T</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>U</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-U</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>V</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-V</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>W</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-023</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>x</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-X</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>Y</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>C-025</s:sku>
       <s:grams>150</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9795415965977</id>
+      <id>https://www./products/9795415965977</id>
       <title>Z</title>
       <s:price currency="BRL">149.90</s:price>
       <s:sku>CL-Z</s:sku>

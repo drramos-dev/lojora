@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
-  <id>https://www.karinapratas.com.br/collections/all.atom</id>
-  <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/collections/all"/>
-  <link rel="self" type="application/atom+xml" href="https://www.karinapratas.com.br/collections/masculino.atom"/>
+  <id>https://www./collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www./collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www./collections/masculino.atom"/>
   <title>Karina Pratas </title>
   <updated>2026-01-23T10:25:12-03:00</updated>
   <author>
     <name>Karina Pratas </name>
   </author>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10248303313177</id>
+    <id>https://www./products/10248303313177</id>
     <published>2026-01-23T10:25:12-03:00</published>
     <updated>2026-01-23T10:25:12-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/porta-cartao-karina-pratas"/>
+    <link rel="alternate" type="text/html" href="https://www./products/porta-cartao-karina-pratas"/>
     <title>Porta Cartão Karina Pratas</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -70,14 +70,14 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10248303313177</id>
+      <id>https://www./products/10248303313177</id>
       <title>PRETO</title>
       <s:price currency="BRL">74.90</s:price>
       <s:sku/>
       <s:grams>0</s:grams>
     </s:variant>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10248303313177</id>
+      <id>https://www./products/10248303313177</id>
       <title>VERMELHO</title>
       <s:price currency="BRL">74.90</s:price>
       <s:sku/>
@@ -85,10 +85,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10181070389529</id>
+    <id>https://www./products/10181070389529</id>
     <published>2025-11-02T11:48:38-03:00</published>
     <updated>2025-11-02T11:48:38-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/oculos-de-sol-vintage-karina-pratas"/>
+    <link rel="alternate" type="text/html" href="https://www./products/oculos-de-sol-vintage-karina-pratas"/>
     <title>Óculos de Sol Vintage Karina Pratas</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -167,7 +167,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10181070389529</id>
+      <id>https://www./products/10181070389529</id>
       <title>Default Title</title>
       <s:price currency="BRL">79.90</s:price>
       <s:sku>BBOV-KP</s:sku>
@@ -175,10 +175,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10154660036889</id>
+    <id>https://www./products/10154660036889</id>
     <published>2025-10-04T11:08:16-03:00</published>
     <updated>2025-10-04T11:08:16-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/bracelete-quadrado-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/bracelete-quadrado-em-prata-925"/>
     <title>Bracelete Quadrado em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -231,7 +231,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10154660036889</id>
+      <id>https://www./products/10154660036889</id>
       <title>Default Title</title>
       <s:price currency="BRL">119.90</s:price>
       <s:sku/>
@@ -239,10 +239,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10153067839769</id>
+    <id>https://www./products/10153067839769</id>
     <published>2025-10-02T09:32:55-03:00</published>
     <updated>2025-10-02T09:32:55-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/presente-necessaire"/>
+    <link rel="alternate" type="text/html" href="https://www./products/presente-necessaire"/>
     <title>Nécessaire Karina Pratas</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -287,7 +287,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10153067839769</id>
+      <id>https://www./products/10153067839769</id>
       <title>Default Title</title>
       <s:price currency="BRL">89.90</s:price>
       <s:sku/>
@@ -295,10 +295,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/10153052340505</id>
+    <id>https://www./products/10153052340505</id>
     <published>2025-10-02T08:59:07-03:00</published>
     <updated>2025-10-02T08:59:07-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/presente-porta-joias-cor-sortida"/>
+    <link rel="alternate" type="text/html" href="https://www./products/presente-porta-joias-cor-sortida"/>
     <title>Porta Joias Karina Pratas</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -345,7 +345,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/10153052340505</id>
+      <id>https://www./products/10153052340505</id>
       <title>Default Title</title>
       <s:price currency="BRL">129.90</s:price>
       <s:sku/>
@@ -353,10 +353,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9969593942297</id>
+    <id>https://www./products/9969593942297</id>
     <published>2025-07-07T18:51:27-03:00</published>
     <updated>2025-07-07T18:51:27-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/escapulario-sao-bento-oval-placa-movel-em-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/escapulario-sao-bento-oval-placa-movel-em-prata-925"/>
     <title>Escapulário São Bento Oval Placa Móvel em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -387,7 +387,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9969593942297</id>
+      <id>https://www./products/9969593942297</id>
       <title>Default Title</title>
       <s:price currency="BRL">499.90</s:price>
       <s:sku>C-072</s:sku>
@@ -395,10 +395,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9949583933721</id>
+    <id>https://www./products/9949583933721</id>
     <published>2025-06-07T16:47:59-03:00</published>
     <updated>2025-06-07T16:47:59-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-cruz-com-manto-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-cruz-com-manto-prata-925"/>
     <title>Corrente Cruz com Manto em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -445,7 +445,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9949583933721</id>
+      <id>https://www./products/9949583933721</id>
       <title>Default Title</title>
       <s:price currency="BRL">349.90</s:price>
       <s:sku>C-077</s:sku>
@@ -453,10 +453,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9949583802649</id>
+    <id>https://www./products/9949583802649</id>
     <published>2025-06-07T16:46:12-03:00</published>
     <updated>2025-06-07T16:46:12-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-cruz-com-corpo-de-cristo-prata-925"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-cruz-com-corpo-de-cristo-prata-925"/>
     <title>Corrente Cruz com Corpo de Cristo Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -503,7 +503,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9949583802649</id>
+      <id>https://www./products/9949583802649</id>
       <title>Default Title</title>
       <s:price currency="BRL">249.90</s:price>
       <s:sku>CCCMPT925</s:sku>
@@ -511,10 +511,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9942525509913</id>
+    <id>https://www./products/9942525509913</id>
     <published>2025-05-28T13:07:30-03:00</published>
     <updated>2025-05-28T13:07:30-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-argos-em-prata-925-70-cm"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-argos-em-prata-925-70-cm"/>
     <title>Corrente Argos em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -561,7 +561,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9942525509913</id>
+      <id>https://www./products/9942525509913</id>
       <title>Default Title</title>
       <s:price currency="BRL">209.90</s:price>
       <s:sku>CAPT925</s:sku>
@@ -569,10 +569,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9942522233113</id>
+    <id>https://www./products/9942522233113</id>
     <published>2025-05-28T13:02:26-03:00</published>
     <updated>2025-05-28T13:02:26-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-piastrini-em-prata-925-delicadeza-com-brilho-sutil"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-piastrini-em-prata-925-delicadeza-com-brilho-sutil"/>
     <title>Corrente Piastrini em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -618,7 +618,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9942522233113</id>
+      <id>https://www./products/9942522233113</id>
       <title>Default Title</title>
       <s:price currency="BRL">214.90</s:price>
       <s:sku>CPPT925</s:sku>
@@ -626,10 +626,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794898657561</id>
+    <id>https://www./products/9794898657561</id>
     <published>2024-12-19T14:50:45-03:00</published>
     <updated>2024-12-19T14:50:45-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-de-prata-gucci-70-cm-estilo-inconfundivel"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-de-prata-gucci-70-cm-estilo-inconfundivel"/>
     <title>Corrente De Prata Gucci Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -675,7 +675,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794898657561</id>
+      <id>https://www./products/9794898657561</id>
       <title>Default Title</title>
       <s:price currency="BRL">289.90</s:price>
       <s:sku>HFHFKVHQR</s:sku>
@@ -683,10 +683,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794891153689</id>
+    <id>https://www./products/9794891153689</id>
     <published>2024-12-19T14:42:10-03:00</published>
     <updated>2024-12-19T14:42:10-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pulseira-de-prata-grumet-5mm-sofisticacao-e-estilo"/>
+    <link rel="alternate" type="text/html" href="https://www./products/pulseira-de-prata-grumet-5mm-sofisticacao-e-estilo"/>
     <title>Pulseira Grumet 5 mm Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -718,7 +718,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794891153689</id>
+      <id>https://www./products/9794891153689</id>
       <title>Default Title</title>
       <s:price currency="BRL">269.90</s:price>
       <s:sku>KD9YHJ3WM</s:sku>
@@ -726,10 +726,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794891055385</id>
+    <id>https://www./products/9794891055385</id>
     <published>2024-12-19T14:41:57-03:00</published>
     <updated>2024-12-19T14:41:57-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pulseira-de-prata-grumet-2-mm-classica-e-moderna"/>
+    <link rel="alternate" type="text/html" href="https://www./products/pulseira-de-prata-grumet-2-mm-classica-e-moderna"/>
     <title>Pulseira Grumet 2 mm Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -761,7 +761,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794891055385</id>
+      <id>https://www./products/9794891055385</id>
       <title>Default Title</title>
       <s:price currency="BRL">199.90</s:price>
       <s:sku>54UZXDUNE</s:sku>
@@ -769,10 +769,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794886140185</id>
+    <id>https://www./products/9794886140185</id>
     <published>2024-12-19T14:37:05-03:00</published>
     <updated>2024-12-19T14:37:05-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-masculina-cruz-lisa-60-cm-em-prata"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-masculina-cruz-lisa-60-cm-em-prata"/>
     <title>Corrente Masculina Cruz Lisa Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -830,7 +830,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794886140185</id>
+      <id>https://www./products/9794886140185</id>
       <title>Default Title</title>
       <s:price currency="BRL">249.90</s:price>
       <s:sku>C-076</s:sku>
@@ -838,10 +838,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794885091609</id>
+    <id>https://www./products/9794885091609</id>
     <published>2024-12-19T14:36:24-03:00</published>
     <updated>2024-12-19T14:36:24-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-masculina-com-pingente-de-sao-bento-60-cm"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-masculina-com-pingente-de-sao-bento-60-cm"/>
     <title>Corrente Masculina Com Pingente de São Bento Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -888,7 +888,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794885091609</id>
+      <id>https://www./products/9794885091609</id>
       <title>Default Title</title>
       <s:price currency="BRL">249.90</s:price>
       <s:sku>CMSBPT92560CM</s:sku>
@@ -896,10 +896,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794715320601</id>
+    <id>https://www./products/9794715320601</id>
     <published>2024-12-19T12:47:56-03:00</published>
     <updated>2024-12-19T12:47:56-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pulseira-de-prata-bismark-elegancia-e-sofisticacao-em-cada-elo"/>
+    <link rel="alternate" type="text/html" href="https://www./products/pulseira-de-prata-bismark-elegancia-e-sofisticacao-em-cada-elo"/>
     <title>Pulseira de Prata Bismark Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -945,7 +945,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794715320601</id>
+      <id>https://www./products/9794715320601</id>
       <title>Default Title</title>
       <s:price currency="BRL">139.90</s:price>
       <s:sku>YX7J3TNY7</s:sku>
@@ -953,10 +953,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794714239257</id>
+    <id>https://www./products/9794714239257</id>
     <published>2024-12-19T12:46:55-03:00</published>
     <updated>2024-12-19T12:46:55-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pulseira-de-prata-grumet-3-mm-elegancia-e-durabilidade-em-cada-elo"/>
+    <link rel="alternate" type="text/html" href="https://www./products/pulseira-de-prata-grumet-3-mm-elegancia-e-durabilidade-em-cada-elo"/>
     <title>Pulseira Grumet 3 mm Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1002,7 +1002,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794714239257</id>
+      <id>https://www./products/9794714239257</id>
       <title>Default Title</title>
       <s:price currency="BRL">219.90</s:price>
       <s:sku>4GLFL2EXK</s:sku>
@@ -1010,10 +1010,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794708046105</id>
+    <id>https://www./products/9794708046105</id>
     <published>2024-12-19T12:43:49-03:00</published>
     <updated>2024-12-19T12:43:49-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/pulseira-de-prata-4mm-simplicidade-com-charme"/>
+    <link rel="alternate" type="text/html" href="https://www./products/pulseira-de-prata-4mm-simplicidade-com-charme"/>
     <title>Pulseira Grumet 4 mm Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1060,7 +1060,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794708046105</id>
+      <id>https://www./products/9794708046105</id>
       <title>Default Title</title>
       <s:price currency="BRL">249.90</s:price>
       <s:sku>HLUGGMTZR</s:sku>
@@ -1068,10 +1068,10 @@
     </s:variant>
   </entry>
   <entry>
-    <id>https://www.karinapratas.com.br/products/9794703458585</id>
+    <id>https://www./products/9794703458585</id>
     <published>2024-12-19T12:40:05-03:00</published>
     <updated>2024-12-19T12:40:05-03:00</updated>
-    <link rel="alternate" type="text/html" href="https://www.karinapratas.com.br/products/corrente-de-prata-rabo-de-rato-60-cm"/>
+    <link rel="alternate" type="text/html" href="https://www./products/corrente-de-prata-rabo-de-rato-60-cm"/>
     <title>Corrente Rabo de Rato Em Prata 925</title>
     <s:type></s:type>
     <s:vendor>Karina Pratas </s:vendor>
@@ -1118,7 +1118,7 @@
 ]]>
     </summary>
     <s:variant>
-      <id>https://www.karinapratas.com.br/products/9794703458585</id>
+      <id>https://www./products/9794703458585</id>
       <title>Default Title</title>
       <s:price currency="BRL">339.90</s:price>
       <s:sku>7JZNL6D7D</s:sku>
